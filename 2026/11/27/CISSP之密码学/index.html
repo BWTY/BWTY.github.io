@@ -28,7 +28,7 @@
 <meta property="og:description" content="对称密码 &#x2F; 非对称密码 &#x2F; 哈希函数 &#x2F; 数字签名 &#x2F; 公钥基础设施 &#x2F; 混合加密法 &#x2F; 应用密码学。">
 <meta property="og:locale" content="en_US">
 <meta property="article:published_time" content="2026-11-27T11:57:14.000Z">
-<meta property="article:modified_time" content="2026-11-28T08:33:17.847Z">
+<meta property="article:modified_time" content="2026-12-01T13:58:15.705Z">
 <meta property="article:author" content="BWTY">
 <meta name="twitter:card" content="summary">
 
@@ -116,7 +116,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%86%E7%A0%81%E5%9F%BA%E7%A1%80"><span class="nav-number">1.</span> <span class="nav-text">密码基础</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%80%BB%E8%BE%91%E8%BF%90%E7%AE%97"><span class="nav-number">2.</span> <span class="nav-text">逻辑运算</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%A0%B8%E5%BF%83%E6%A6%82%E5%BF%B5"><span class="nav-number">3.</span> <span class="nav-text">核心概念</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8F%A4%E5%85%B8%E5%AF%86%E7%A0%81"><span class="nav-number">4.</span> <span class="nav-text">古典密码</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%A7%BB%E4%BD%8D%E5%AF%86%E7%A0%81"><span class="nav-number">4.1.</span> <span class="nav-text">移位密码</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%9B%BF%E6%8D%A2%E5%AF%86%E7%A0%81"><span class="nav-number">4.2.</span> <span class="nav-text">替换密码</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%BF%90%E5%8A%A8%E5%AF%86%E9%92%A5%E5%AF%86%E7%A0%81%EF%BC%88%E4%B9%9F%E7%A7%B0%E4%B9%A6%E5%AF%86%E7%A0%81%EF%BC%89"><span class="nav-number">4.3.</span> <span class="nav-text">运动密钥密码（也称书密码）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9D%97%E5%AF%86%E7%A0%81-vs-%E6%B5%81%E5%AF%86%E7%A0%81"><span class="nav-number">4.4.</span> <span class="nav-text">块密码 vs 流密码</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%B7%B7%E6%B7%86%E4%B8%8E%E6%89%A9%E6%95%A3"><span class="nav-number">4.5.</span> <span class="nav-text">混淆与扩散</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%8E%B0%E4%BB%A3%E5%AF%86%E7%A0%81%E5%AD%A6"><span class="nav-number">5.</span> <span class="nav-text">现代密码学</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-%E5%AF%B9%E7%A7%B0%E5%8A%A0%E5%AF%86"><span class="nav-number">5.1.</span> <span class="nav-text">1. 对称加密</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-%E9%9D%9E%E5%AF%B9%E7%A7%B0%E5%8A%A0%E5%AF%86"><span class="nav-number">5.2.</span> <span class="nav-text">2. 非对称加密</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-%E5%93%88%E5%B8%8C%E7%AE%97%E6%B3%95"><span class="nav-number">5.3.</span> <span class="nav-text">3. 哈希算法</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#4-%E6%B7%B7%E5%90%88%E5%8A%A0%E5%AF%86"><span class="nav-number">5.4.</span> <span class="nav-text">4. 混合加密</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%86%E7%A0%81%E7%B1%BB%E5%9E%8B"><span class="nav-number">6.</span> <span class="nav-text">密码类型</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AF%B9%E7%A7%B0%E5%8A%A0%E5%AF%86%E8%BF%90%E8%A1%8C%E6%A8%A1%E5%BC%8F"><span class="nav-number">6.1.</span> <span class="nav-text">对称加密运行模式</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%B9%E7%A7%B0%E5%AF%86%E7%A0%81"><span class="nav-number">7.</span> <span class="nav-text">对称密码</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#DES"><span class="nav-number">7.1.</span> <span class="nav-text">DES</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3DES"><span class="nav-number">7.2.</span> <span class="nav-text">3DES</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9B%BD%E9%99%85%E6%95%B0%E6%8D%AE%E5%8A%A0%E5%AF%86%E7%AE%97%E6%B3%95-IDEA"><span class="nav-number">7.3.</span> <span class="nav-text">国际数据加密算法 (IDEA)</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Blowfish"><span class="nav-number">7.4.</span> <span class="nav-text">Blowfish</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Skipjack"><span class="nav-number">7.5.</span> <span class="nav-text">Skipjack</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#RSA%EF%BC%88RC4-RC5-RC6%EF%BC%89"><span class="nav-number">7.6.</span> <span class="nav-text">RSA（RC4 &#x2F; RC5 &#x2F; RC6）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%AB%98%E7%BA%A7%E5%8A%A0%E5%AF%86%E6%A0%87%E5%87%86-AES"><span class="nav-number">7.7.</span> <span class="nav-text">高级加密标准 (AES)</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#CAST"><span class="nav-number">7.8.</span> <span class="nav-text">CAST</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Twofish"><span class="nav-number">7.9.</span> <span class="nav-text">Twofish</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%B9%E7%A7%B0%E5%AF%86%E9%92%A5%E7%AE%A1%E7%90%86"><span class="nav-number">8.</span> <span class="nav-text">对称密钥管理</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-%E5%88%9B%E5%BB%BA%E5%92%8C%E5%88%86%E5%8F%91"><span class="nav-number">8.1.</span> <span class="nav-text">1. 创建和分发</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-%E5%AD%98%E5%82%A8%E5%92%8C%E9%94%80%E6%AF%81"><span class="nav-number">8.2.</span> <span class="nav-text">2. 存储和销毁</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-%E6%89%98%E7%AE%A1%E5%92%8C%E6%81%A2%E5%A4%8D"><span class="nav-number">8.3.</span> <span class="nav-text">3. 托管和恢复</span></a></li></ol></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%86%E7%A0%81%E5%9F%BA%E7%A1%80"><span class="nav-number">1.</span> <span class="nav-text">密码基础</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%80%BB%E8%BE%91%E8%BF%90%E7%AE%97"><span class="nav-number">2.</span> <span class="nav-text">逻辑运算</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%A0%B8%E5%BF%83%E6%A6%82%E5%BF%B5"><span class="nav-number">3.</span> <span class="nav-text">核心概念</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8F%A4%E5%85%B8%E5%AF%86%E7%A0%81"><span class="nav-number">4.</span> <span class="nav-text">古典密码</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%A7%BB%E4%BD%8D%E5%AF%86%E7%A0%81"><span class="nav-number">4.1.</span> <span class="nav-text">移位密码</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%9B%BF%E6%8D%A2%E5%AF%86%E7%A0%81"><span class="nav-number">4.2.</span> <span class="nav-text">替换密码</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%BF%90%E5%8A%A8%E5%AF%86%E9%92%A5%E5%AF%86%E7%A0%81%EF%BC%88%E4%B9%9F%E7%A7%B0%E4%B9%A6%E5%AF%86%E7%A0%81%EF%BC%89"><span class="nav-number">4.3.</span> <span class="nav-text">运动密钥密码（也称书密码）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9D%97%E5%AF%86%E7%A0%81-vs-%E6%B5%81%E5%AF%86%E7%A0%81"><span class="nav-number">4.4.</span> <span class="nav-text">块密码 vs 流密码</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%B7%B7%E6%B7%86%E4%B8%8E%E6%89%A9%E6%95%A3"><span class="nav-number">4.5.</span> <span class="nav-text">混淆与扩散</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%8E%B0%E4%BB%A3%E5%AF%86%E7%A0%81%E5%AD%A6"><span class="nav-number">5.</span> <span class="nav-text">现代密码学</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-%E5%AF%B9%E7%A7%B0%E5%8A%A0%E5%AF%86"><span class="nav-number">5.1.</span> <span class="nav-text">1. 对称加密</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-%E9%9D%9E%E5%AF%B9%E7%A7%B0%E5%8A%A0%E5%AF%86"><span class="nav-number">5.2.</span> <span class="nav-text">2. 非对称加密</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-%E5%93%88%E5%B8%8C%E7%AE%97%E6%B3%95"><span class="nav-number">5.3.</span> <span class="nav-text">3. 哈希算法</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#4-%E6%B7%B7%E5%90%88%E5%8A%A0%E5%AF%86"><span class="nav-number">5.4.</span> <span class="nav-text">4. 混合加密</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%86%E7%A0%81%E7%B1%BB%E5%9E%8B"><span class="nav-number">6.</span> <span class="nav-text">密码类型</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AF%B9%E7%A7%B0%E5%8A%A0%E5%AF%86%E8%BF%90%E8%A1%8C%E6%A8%A1%E5%BC%8F"><span class="nav-number">6.1.</span> <span class="nav-text">对称加密运行模式</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%B9%E7%A7%B0%E5%AF%86%E7%A0%81"><span class="nav-number">7.</span> <span class="nav-text">对称密码</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#DES"><span class="nav-number">7.1.</span> <span class="nav-text">DES</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3DES"><span class="nav-number">7.2.</span> <span class="nav-text">3DES</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9B%BD%E9%99%85%E6%95%B0%E6%8D%AE%E5%8A%A0%E5%AF%86%E7%AE%97%E6%B3%95-IDEA"><span class="nav-number">7.3.</span> <span class="nav-text">国际数据加密算法 (IDEA)</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Blowfish"><span class="nav-number">7.4.</span> <span class="nav-text">Blowfish</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Skipjack"><span class="nav-number">7.5.</span> <span class="nav-text">Skipjack</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#RSA%EF%BC%88RC4-RC5-RC6%EF%BC%89"><span class="nav-number">7.6.</span> <span class="nav-text">RSA（RC4 &#x2F; RC5 &#x2F; RC6）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%AB%98%E7%BA%A7%E5%8A%A0%E5%AF%86%E6%A0%87%E5%87%86-AES"><span class="nav-number">7.7.</span> <span class="nav-text">高级加密标准 (AES)</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#CAST"><span class="nav-number">7.8.</span> <span class="nav-text">CAST</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Twofish"><span class="nav-number">7.9.</span> <span class="nav-text">Twofish</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%B9%E7%A7%B0%E5%AF%86%E9%92%A5%E7%AE%A1%E7%90%86"><span class="nav-number">8.</span> <span class="nav-text">对称密钥管理</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-%E5%88%9B%E5%BB%BA%E5%92%8C%E5%88%86%E5%8F%91"><span class="nav-number">8.1.</span> <span class="nav-text">1. 创建和分发</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-%E5%AD%98%E5%82%A8%E5%92%8C%E9%94%80%E6%AF%81"><span class="nav-number">8.2.</span> <span class="nav-text">2. 存储和销毁</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-%E6%89%98%E7%AE%A1%E5%92%8C%E6%81%A2%E5%A4%8D"><span class="nav-number">8.3.</span> <span class="nav-text">3. 托管和恢复</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E9%9D%9E%E5%AF%B9%E7%A7%B0%E5%AF%86%E7%A0%81"><span class="nav-number">9.</span> <span class="nav-text">非对称密码</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#RSA"><span class="nav-number">9.1.</span> <span class="nav-text">RSA</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#ElGamal"><span class="nav-number">9.2.</span> <span class="nav-text">ElGamal</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%A4%AD%E5%9C%86%E6%9B%B2%E7%BA%BF"><span class="nav-number">9.3.</span> <span class="nav-text">椭圆曲线</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Diffie-Hellman-%E5%AF%86%E9%92%A5%E4%BA%A4%E6%8D%A2"><span class="nav-number">9.4.</span> <span class="nav-text">Diffie-Hellman 密钥交换</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%87%8F%E5%AD%90%E5%AF%86%E7%A0%81"><span class="nav-number">9.5.</span> <span class="nav-text">量子密码</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%93%88%E5%B8%8C%E5%87%BD%E6%95%B0"><span class="nav-number">10.</span> <span class="nav-text">哈希函数</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#SHA%EF%BC%88%E5%AE%89%E5%85%A8%E5%93%88%E5%B8%8C%E7%AE%97%E6%B3%95%EF%BC%89"><span class="nav-number">10.1.</span> <span class="nav-text">SHA（安全哈希算法）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#MD5"><span class="nav-number">10.2.</span> <span class="nav-text">MD5</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#RIPEMD"><span class="nav-number">10.3.</span> <span class="nav-text">RIPEMD</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%95%B0%E5%AD%97%E7%AD%BE%E5%90%8D"><span class="nav-number">11.</span> <span class="nav-text">数字签名</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#HMAC%EF%BC%88%E5%9F%BA%E4%BA%8E%E5%93%88%E5%B8%8C%E7%9A%84%E6%B6%88%E6%81%AF%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E7%A0%81%EF%BC%89"><span class="nav-number">11.1.</span> <span class="nav-text">HMAC（基于哈希的消息身份认证码）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#DSS%EF%BC%88%E6%95%B0%E5%AD%97%E7%AD%BE%E5%90%8D%E6%A0%87%E5%87%86%EF%BC%89"><span class="nav-number">11.2.</span> <span class="nav-text">DSS（数字签名标准）</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%85%AC%E9%92%A5%E5%8A%A0%E5%AF%86%E5%92%8C%E6%95%B0%E5%AD%97%E7%AD%BE%E5%90%8D%E7%9A%84%E5%9B%9B%E4%B8%AA%E6%A0%B8%E5%BF%83%E5%8E%9F%E5%88%99"><span class="nav-number">11.3.</span> <span class="nav-text">公钥加密和数字签名的四个核心原则</span></a></li></ol></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -193,7 +193,7 @@
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">Edited on</span>
-      <time title="Modified: 2026-11-28 16:33:17" itemprop="dateModified" datetime="2026-11-28T16:33:17+08:00">2026-11-28</time>
+      <time title="Modified: 2026-12-01 21:58:15" itemprop="dateModified" datetime="2026-12-01T21:58:15+08:00">2026-12-01</time>
     </span>
 
   
@@ -436,6 +436,117 @@
 <h3 id="3-托管和恢复"><a href="#3-托管和恢复" class="headerlink" title="3. 托管和恢复"></a>3. 托管和恢复</h3><ol>
 <li><strong>公平密码系统</strong>：用于通信的密钥分为 2 或多段，单片段独立交给第三方保管（权限分割）；</li>
 <li><strong>托管加密标准</strong>：密钥恢复代理（RA）可恢复分配给各用户的加密密钥，使用 N 取 M 的方式恢复密钥。</li>
+</ol>
+<h2 id="非对称密码"><a href="#非对称密码" class="headerlink" title="非对称密码"></a>非对称密码</h2><h3 id="RSA"><a href="#RSA" class="headerlink" title="RSA"></a>RSA</h3><p><strong>公钥 &#x2F; 私钥生成步骤：</strong></p>
+<ol>
+<li>选取两个大素数（每个都约为 200 位），用 p 和 q 表示；</li>
+<li>计算乘积 n：<code>n = p * q</code>；</li>
+<li>挑选满足以下两个要求的数 e：<ul>
+<li>e 小于 n；</li>
+<li>e 和 (p-1)(q-1) 互素（互素：两数没有除 1 以外的公因数）；</li>
+</ul>
+</li>
+<li>找到一个数 d，使得 <code>e * d = 1 mod ((p-1)(q-1))</code>；</li>
+<li>将 e + n 作为公钥分发给密码系统所有用户，d 作为私钥保密。</li>
+</ol>
+<p><strong>加 &#x2F; 解密过程：</strong></p>
+<ul>
+<li>加密：<code>C = Pᵉ mod n</code></li>
+<li>解密：<code>P = Cᵈ mod n</code></li>
+</ul>
+<p><strong>密钥长度</strong>：3072 位。</p>
+<h3 id="ElGamal"><a href="#ElGamal" class="headerlink" title="ElGamal"></a>ElGamal</h3><h3 id="椭圆曲线"><a href="#椭圆曲线" class="headerlink" title="椭圆曲线"></a>椭圆曲线</h3><p>椭圆公式：<code>y² = x³ + ax + b</code></p>
+<h3 id="Diffie-Hellman-密钥交换"><a href="#Diffie-Hellman-密钥交换" class="headerlink" title="Diffie-Hellman 密钥交换"></a>Diffie-Hellman 密钥交换</h3><h3 id="量子密码"><a href="#量子密码" class="headerlink" title="量子密码"></a>量子密码</h3><h2 id="哈希函数"><a href="#哈希函数" class="headerlink" title="哈希函数"></a>哈希函数</h2><p><strong>哈希函数目的</strong>：提取一条可能较长的信息，从信息内容派生唯一输出值（消息摘要）。</p>
+<ul>
+<li>消息摘要长度至少为 128 位。</li>
+<li><strong>哈希函数基本要求</strong>：<ol>
+<li>输入可为任意长度；</li>
+<li>输出长度固定；</li>
+<li>计算对输入相对容易；</li>
+<li>单向；</li>
+<li>抗碰撞。</li>
+</ol>
+</li>
+</ul>
+<h3 id="SHA（安全哈希算法）"><a href="#SHA（安全哈希算法）" class="headerlink" title="SHA（安全哈希算法）"></a>SHA（安全哈希算法）</h3><p><strong>SHA-1</strong></p>
+<ul>
+<li>对任意长度输入输出 160 位消息摘要（可处理 512 位块中的消息）；</li>
+<li>当消息长度不是 512 的倍数，SHA 会附加数据填充信息。</li>
+</ul>
+<p><strong>SHA-2</strong></p>
+<table>
+<thead>
+<tr>
+<th>算法</th>
+<th>块大小</th>
+<th>摘要长度</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>SHA-256</td>
+<td>512 位</td>
+<td>256 位</td>
+</tr>
+<tr>
+<td>SHA-224</td>
+<td>512 位</td>
+<td>224 位</td>
+</tr>
+<tr>
+<td>SHA-512</td>
+<td>1024 位</td>
+<td>512 位</td>
+</tr>
+<tr>
+<td>SHA-384</td>
+<td>1024 位</td>
+<td>384 位</td>
+</tr>
+</tbody></table>
+<h3 id="MD5"><a href="#MD5" class="headerlink" title="MD5"></a>MD5</h3><ul>
+<li>处理 512 位消息块；</li>
+<li>通过 4 轮不同计算生成 128 位的消息摘要（长度与 MD2 &#x2F; MD4 算法生成的摘要长度相同）；</li>
+<li>消息长度需比 512 的倍数小 64 位。</li>
+</ul>
+<h3 id="RIPEMD"><a href="#RIPEMD" class="headerlink" title="RIPEMD"></a>RIPEMD</h3><ul>
+<li>RIPEMD &#x2F; RIPEMD-128：生成 128 位摘要，且含一些结构化缺陷；</li>
+<li>RIPEMD-160：生成 160 位哈希值。</li>
+</ul>
+<h2 id="数字签名"><a href="#数字签名" class="headerlink" title="数字签名"></a>数字签名</h2><p><strong>数字签名目的：</strong></p>
+<ol>
+<li>有数字签名的消息可向接收者保证，消息确实来自声称的发送者，还提供不可否认性保障；</li>
+<li>有数字签名的消息可向接收者保证，消息在接收者和发送者之间传递过程中未发生改动（可抵御恶意篡改和无意改动，例如通信过程中发生的故障，比如电子干扰等）。</li>
+</ol>
+<p>数字签名算法依赖公钥加密法和哈希函数发挥组合作用。</p>
+<p><strong>算法流程：</strong></p>
+<ol>
+<li><strong>A 向 B 发送消息并加上数字签名：</strong><ol>
+<li>A 用哈希算法为明文生成消息摘要；</li>
+<li>A 用私钥单独给消息摘要进行加密（被加密的摘要就是数字签名）；</li>
+<li>A 把签名的数字摘要放在明文末尾；</li>
+<li>将有附件的消息发送给 B。</li>
+</ol>
+</li>
+<li><strong>B 收到消息后验证签名：</strong><ol>
+<li>B 用 A 的公钥解密签名；</li>
+<li>用与 A 相同的哈希函数给整个明文创建消息摘要；</li>
+<li>B 将解密的消息摘要与自己计算的进行对比，匹配则证明是 A 发送的，反之则不是或传输有波动。</li>
+</ol>
+</li>
+</ol>
+<h3 id="HMAC（基于哈希的消息身份认证码）"><a href="#HMAC（基于哈希的消息身份认证码）" class="headerlink" title="HMAC（基于哈希的消息身份认证码）"></a>HMAC（基于哈希的消息身份认证码）</h3><ul>
+<li>HMAC 保证传输的完整性，但不提供不可否认性；</li>
+<li>通过一个共享秘密密钥与任何标准消息摘要生成算法配套使用（仅知晓密钥的通信参与方可生成或验证数字签名）。</li>
+</ul>
+<h3 id="DSS（数字签名标准）"><a href="#DSS（数字签名标准）" class="headerlink" title="DSS（数字签名标准）"></a>DSS（数字签名标准）</h3><ul>
+<li>这份文件规定所有数字签名算法都必须使用 SHA-3 哈希函数；</li>
+<li>DSS 还规定可用来支持数字签名基础设施的加密算法，当前已批准的标准加密算法有：DSA &#x2F; RSA &#x2F; 椭圆曲线 DSA。</li>
+</ul>
+<h3 id="公钥加密和数字签名的四个核心原则"><a href="#公钥加密和数字签名的四个核心原则" class="headerlink" title="公钥加密和数字签名的四个核心原则"></a>公钥加密和数字签名的四个核心原则</h3><ol>
+<li>如果加密消息，则使用接收者的公钥；</li>
+<li>如果解密发给你的消息，则使用自己的私钥；</li>
+<li>如果给即将发送给别人的消息加数字签名，则使用私钥；</li>
+<li>如果验证别人发来消息上的签名，则使用发送者的公钥。</li>
 </ol>
 
     </div>
