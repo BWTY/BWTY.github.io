@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#0aa6a0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0aa6a0" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#0aa6a0">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"example.com","root":"/","images":"/images","scheme":"Muse","darkmode":true,"version":"8.29.1","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="OSI 模型 &#x2F; TCP&#x2F;IP 模型 &#x2F; 通用应用层协议 &#x2F; 传输层协议 &#x2F; 域名系统 &#x2F; 互联网协议网络 &#x2F; ARP 关注点 &#x2F; 安全通信协议 &#x2F; 内容分发网络 &#x2F; 安全网络组件。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CISSP--计算机网络">
+<meta property="og:url" content="http://example.com/2026/12/02/CISSP%E4%B9%8B%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/index.html">
+<meta property="og:site_name" content="It&#39;s Me.">
+<meta property="og:description" content="OSI 模型 &#x2F; TCP&#x2F;IP 模型 &#x2F; 通用应用层协议 &#x2F; 传输层协议 &#x2F; 域名系统 &#x2F; 互联网协议网络 &#x2F; ARP 关注点 &#x2F; 安全通信协议 &#x2F; 内容分发网络 &#x2F; 安全网络组件。">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-02T11:56:14.000Z">
+<meta property="article:modified_time" content="2026-12-02T13:08:44.919Z">
+<meta property="article:author" content="BWTY">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="http://example.com/2026/12/02/CISSP%E4%B9%8B%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"en","comments":true,"permalink":"http://example.com/2026/12/02/CISSP%E4%B9%8B%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/","path":"2026/12/02/CISSP之计算机网络/","title":"CISSP--计算机网络"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>CISSP--计算机网络 | It's Me.</title>
+  
+
+
+
+
+
+
+
+
+  
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  
+
+
+
+
+
+
+  
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-search popup-trigger" aria-label="Search" role="button">
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+        <p class="site-title" itemprop="description">Welcome to my Blog.</p>
+      <i class="logo-line"></i>
+    </a>
+  </div>
+
+  <div class="site-nav-toggle" aria-label="Toggle navigation bar" role="button">
+  </div>
+</div>
+
+
+
+
+
+
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          Table of Contents
+        </li>
+        <li class="sidebar-nav-overview">
+          Overview
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%B0%81%E8%A3%85-%E8%A7%A3%E5%B0%81"><span class="nav-number">1.</span> <span class="nav-text">封装 &#x2F; 解封</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#OSI-%E4%B8%83%E5%B1%82%E6%A8%A1%E5%9E%8B"><span class="nav-number">2.</span> <span class="nav-text">OSI 七层模型</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%90%84%E5%B1%82%E5%9F%BA%E7%A1%80%E5%8D%95%E5%85%83"><span class="nav-number">2.1.</span> <span class="nav-text">各层基础单元</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%90%84%E5%B1%82%E5%8A%9F%E8%83%BD%E5%92%8C%E8%81%8C%E8%B4%A3"><span class="nav-number">2.2.</span> <span class="nav-text">各层功能和职责</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#7-%E5%B1%82-%C2%B7-%E5%BA%94%E7%94%A8%E5%B1%82"><span class="nav-number">2.2.1.</span> <span class="nav-text">7 层 · 应用层</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#6-%E5%B1%82-%C2%B7-%E8%A1%A8%E7%A4%BA%E5%B1%82"><span class="nav-number">2.2.2.</span> <span class="nav-text">6 层 · 表示层</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#5-%E5%B1%82-%C2%B7-%E4%BC%9A%E8%AF%9D%E5%B1%82"><span class="nav-number">2.2.3.</span> <span class="nav-text">5 层 · 会话层</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#4-%E5%B1%82-%C2%B7-%E4%BC%A0%E8%BE%93%E5%B1%82"><span class="nav-number">2.2.4.</span> <span class="nav-text">4 层 · 传输层</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#3-%E5%B1%82-%C2%B7-%E7%BD%91%E7%BB%9C%E5%B1%82"><span class="nav-number">2.2.5.</span> <span class="nav-text">3 层 · 网络层</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#2-%E5%B1%82-%C2%B7-%E6%95%B0%E6%8D%AE%E9%93%BE%E8%B7%AF%E5%B1%82"><span class="nav-number">2.2.6.</span> <span class="nav-text">2 层 · 数据链路层</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#1-%E5%B1%82-%C2%B7-%E7%89%A9%E7%90%86%E5%B1%82"><span class="nav-number">2.2.7.</span> <span class="nav-text">1 层 · 物理层</span></a></li></ol></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">BWTY</p>
+  <div class="site-description" itemprop="description"></div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">4</span>
+          <span class="site-state-item-name">posts</span>
+        </a>
+      </div>
+  </nav>
+</div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="en">
+    <link itemprop="mainEntityOfPage" href="http://example.com/2026/12/02/CISSP%E4%B9%8B%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="BWTY">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="It's Me.">
+      <meta itemprop="description" content="">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="CISSP--计算机网络 | It's Me.">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          CISSP--计算机网络
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">Posted on</span>
+      
+
+      <time title="Created: 2026-12-02 19:56:14 / Modified: 21:08:44" itemprop="dateCreated datePublished" datetime="2026-12-02T19:56:14+08:00">2026-12-02</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>OSI 模型 &#x2F; TCP&#x2F;IP 模型 &#x2F; 通用应用层协议 &#x2F; 传输层协议 &#x2F; 域名系统 &#x2F; 互联网协议网络 &#x2F; ARP 关注点 &#x2F; 安全通信协议 &#x2F; 内容分发网络 &#x2F; 安全网络组件。</p>
+<span id="more"></span>
+
+<h2 id="封装-解封"><a href="#封装-解封" class="headerlink" title="封装 &#x2F; 解封"></a>封装 &#x2F; 解封</h2><p>协议层间通信通过封装 &#x2F; 解封实现。</p>
+<ul>
+<li><strong>封装</strong>：将每层从上面层接收到的数据传至下层前，为其添加头部或尾部（仅数据链路层同时添加头部和尾部，其他层不添加尾部）。</li>
+<li>封装在每层时，前一层头和有效载荷成为当前层的有效载荷。</li>
+</ul>
+<h2 id="OSI-七层模型"><a href="#OSI-七层模型" class="headerlink" title="OSI 七层模型"></a>OSI 七层模型</h2><h3 id="各层基础单元"><a href="#各层基础单元" class="headerlink" title="各层基础单元"></a>各层基础单元</h3><table>
+<thead>
+<tr>
+<th>层</th>
+<th>基础单元</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5 &#x2F; 6 &#x2F; 7 层</td>
+<td>PDU（协议数据单元）</td>
+</tr>
+<tr>
+<td>4 层</td>
+<td>TCP（段）&#x2F; UDP（数据报）</td>
+</tr>
+<tr>
+<td>3 层</td>
+<td>IP（数据包）</td>
+</tr>
+<tr>
+<td>2 层</td>
+<td>帧</td>
+</tr>
+<tr>
+<td>1 层</td>
+<td>比特</td>
+</tr>
+</tbody></table>
+<h3 id="各层功能和职责"><a href="#各层功能和职责" class="headerlink" title="各层功能和职责"></a>各层功能和职责</h3><h4 id="7-层-·-应用层"><a href="#7-层-·-应用层" class="headerlink" title="7 层 · 应用层"></a>7 层 · 应用层</h4><ul>
+<li>负责将用户应用程序 &#x2F; 网络服务 &#x2F; 操作系统与协议栈相连接；</li>
+<li>可找到传输文件 &#x2F; 交换信息 &#x2F; 连接到终端所需协议。</li>
+</ul>
+<h4 id="6-层-·-表示层"><a href="#6-层-·-表示层" class="headerlink" title="6 层 · 表示层"></a>6 层 · 表示层</h4><ul>
+<li>负责将数据转换为遵循 OSI 模型的任何操作系统都能理解的格式（负责加解密）。</li>
+</ul>
+<p>与网络通信相关的加密可以部署的 5 个位置：</p>
+<ol>
+<li><strong>预先加密</strong>：软件在将数据发至应用层前加密；</li>
+<li><strong>传输层加密</strong>：常由 TLS 进行；</li>
+<li><strong>VPN 加密</strong>：通常发生在 2 &#x2F; 3 &#x2F; 4 层；</li>
+<li><strong>数据链路层的无线加密</strong>；</li>
+<li><strong>物理层批量加密</strong>：由网卡外部的专用加密设备提供。</li>
+</ol>
+<h4 id="5-层-·-会话层"><a href="#5-层-·-会话层" class="headerlink" title="5 层 · 会话层"></a>5 层 · 会话层</h4><ul>
+<li>负责建立 &#x2F; 维护 &#x2F; 终止两台计算机之间的通信会话（会话层功能由 TCP 在传输层处理，或者 UDP 不进行处理）；</li>
+<li>管理对话规则或对话控制，建立分组和恢复的检查点，并重传自上次验证检查点以来失败或丢失的 PDU。</li>
+</ul>
+<p>通信会话三种约束或控制模式：</p>
+<ol>
+<li><strong>单工</strong>：单向通信；</li>
+<li><strong>半双工</strong>：双向通信，但单次仅单向发送数据；</li>
+<li><strong>全双工</strong>：双向通信，且同时双方发送数据。</li>
+</ol>
+<h4 id="4-层-·-传输层"><a href="#4-层-·-传输层" class="headerlink" title="4 层 · 传输层"></a>4 层 · 传输层</h4><ul>
+<li>负责管理连接的完整性并控制会话；</li>
+<li>在节点（也称设备）间建立通信连接并定义会话规则（会话规则通过握手过程建立）；</li>
+<li>两设备之间建立逻辑连接，提供端到端传输服务，确保数据传输；</li>
+<li>该层包括分段 &#x2F; 排序 &#x2F; 错误检查 &#x2F; 控制数据流 &#x2F; 纠错 &#x2F; 多路复用 &#x2F; 网络服务优化的机制。</li>
+</ul>
+<h4 id="3-层-·-网络层"><a href="#3-层-·-网络层" class="headerlink" title="3 层 · 网络层"></a>3 层 · 网络层</h4><ul>
+<li>负责逻辑寻址和执行路由；</li>
+<li>数据包包头包括源 &#x2F; 目的 IP 地址；</li>
+<li>网络层提供路由或传递导航信息，管理错误检测和节点数据流量（拥塞控制）；</li>
+<li>路由器为第三层运行的基础网络硬件设备（使用目标 IP 地址指导数据包的传输）。</li>
+</ul>
+<p><strong>路由协议</strong></p>
+<p><strong>内部路由：</strong></p>
+<ol>
+<li><strong>距离矢量路由协议</strong>：维护目标网络的列表 + 到达目的地的路径数量（RIP &#x2F; IGRP）；</li>
+<li><strong>链路状态路由协议</strong>：收集路由特性，将速率 &#x2F; 延迟 &#x2F; 误码率 &#x2F; 实际使用资金成本等制表，以做出下一跳决策（OSPF &#x2F; ISIS）。</li>
+</ol>
+<blockquote>
+<p>区别：距离矢量通过逐跳直接相邻的路由器获取路由信息；链路状态将整个网络拓扑存起来，再计算并选择累计花销最小的路径。</p>
+</blockquote>
+<p><strong>外部路由：</strong></p>
+<ul>
+<li><strong>路径向量路由协议</strong>：根据目的地的整个剩余路径做下一跳决策（BGP）。</li>
+</ul>
+<h4 id="2-层-·-数据链路层"><a href="#2-层-·-数据链路层" class="headerlink" title="2 层 · 数据链路层"></a>2 层 · 数据链路层</h4><ul>
+<li>负责将数据包格式化为传输格式，正确格式由网络硬件 &#x2F; 拓扑 &#x2F; 技术决定（例：以太网 IEEE 802.3）；</li>
+<li>本层会将源 &#x2F; 目标硬件地址添加到帧；</li>
+<li>硬件地址就是 <strong>MAC 地址</strong>，6 字节（48 位）的二进制地址，以十六进制表示法编写（十六进制 1 位 &#x3D; 4 位二进制）；</li>
+<li>MAC 地址的前 3 字节是组织唯一标识符（OUI），后 3 字节是制造商分配给该接口的唯一编号；</li>
+<li>交换机和网桥运行在 2 层，它们支持基于 MAC 地址的流量路由。</li>
+</ul>
+<h4 id="1-层-·-物理层"><a href="#1-层-·-物理层" class="headerlink" title="1 层 · 物理层"></a>1 层 · 物理层</h4><ul>
+<li>负责将帧转为比特，以便物理连接介质传输；</li>
+<li>NIC &#x2F; 集线器 &#x2F; 中继器 &#x2F; 集中器 &#x2F; 放大器，执行基于硬件的信号操作。</li>
+</ul>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/2026/11/27/BurpSuite%E5%8A%9F%E8%83%BD/" rel="prev" title="BurpSuite功能">
+                  <i class="fa fa-angle-left"></i> BurpSuite功能
+                </a>
+            </div>
+            <div class="post-nav-item">
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">BWTY</span>
+  </div>
+  <div class="powered-by">Powered by <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/muse/" rel="noopener" target="_blank">NexT.Muse</a>
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="back-to-top" role="button" aria-label="Back to top">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>
